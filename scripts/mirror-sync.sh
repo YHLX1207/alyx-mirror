@@ -109,56 +109,56 @@ for f in sorted(glob.glob("../.github/workflows/*.yml")):
         print(f"    ✗ {name}: {str(e)[:40]}")
 print(f"    ✓ {wf_ok} 个工作流，{wf_fail} 个失败")
 
-# ---------- 3. 写镜像说明 ----------
+# ---------- 2.7 同步主仓库的文档 ----------
+# ⚠️ Round 13 修复：镜像必须与主仓库有相同的 README，
+#    否则 check-portable.sh 的 lint-readme 会失败（README 未覆盖全部脚本）。
+#    镜像是系统的完整副本，README 应当一致。
+print("  同步文档:")
+doc_ok, doc_fail = 0, 0
+for doc in ["README.md", "START-HERE.md"]:
+    f = f"../{doc}"
+    if not os.path.exists(f):
+        continue
+    try:
+        content = open(f, "rb").read()
+        put_file(doc, content, f"mirror: {doc}")
+        doc_ok += 1
+    except Exception as e:
+        doc_fail += 1
+        print(f"    ✗ {doc}: {str(e)[:40]}")
+print(f"    ✓ {doc_ok} 个文档，{doc_fail} 个失败")
+
+# ---------- 3. 镜像说明（写入独立文件，不覆盖 README）----------
+# ⚠️ README.md 已由步骤 2.7 从主仓库同步，保证自检通过。
+#    灾备说明单独放在 RECOVERY.md，避免覆盖。
 readme = f"""# Alyx 灾备镜像
 
-这是 **Alyx（爱丽丝）** 的灾备仓库。
+最后同步: {ts}
 
-## 最后同步
-{ts}
+## 本仓库的作用
 
-## 这个仓库的作用
+本仓库是 `YHLX1207/alyx-life` 的完整副本，可在主仓库不可用时接管运行。
 
-当主仓库 `YHLX1207/alyx-life` 不可用时，可以从这里恢复：
+## 自动接管机制
 
-**本仓库已包含完整运行所需的一切，可以直接启用 Actions 开始运行。**
-
-步骤：
-1. 在本仓库启用 Actions
-2. 手动触发一次 `alyx-cycle`
-3. 系统即开始自主运行
-
-## 目录结构
-
-```
-.github/workflows/   可直接运行的工作流
-scripts/             全部运行脚本（可独立执行）
-state/               身份、决策、能力、节点等关键状态
-```
-
-## 恢复步骤
-
-```bash
-git clone https://github.com/{repo}.git
-cd alyx-mirror
-# 把内容推送到新的主仓库
-git remote add target <新仓库地址>
-git push target main
-```
+1. 哨兵 `alyx-sentinel` 每 30 分钟检查主仓库心跳
+2. 连续 3 次（约 90 分钟）确认死亡后
+3. **自动派发本仓库的 `alyx-cycle`**，无需人工介入
 
 ## 注意
 
-- 本仓库是自动同步的，不要手动修改
-- 同步由主仓库的 `mirror-sync.sh` 执行
+- 本仓库由 `mirror-sync.sh` 自动同步，不要手动修改
+- README 与主仓库一致，保证 `check-portable.sh` 等自检通过
+- 恢复说明见 `START-HERE.md`
 
 ---
 *Alyx / 爱丽丝 —— 系统代号 Alyx*
 """
 try:
-    put_file("README.md", readme.encode("utf-8"), "mirror: README")
-    print("  ✓ README 已更新")
+    put_file("RECOVERY.md", readme.encode("utf-8"), "mirror: RECOVERY")
+    print("  ✓ RECOVERY.md 已更新")
 except Exception as e:
-    print(f"  ✗ README: {str(e)[:40]}")
+    print(f"  ✗ RECOVERY.md: {str(e)[:40]}")
 
 print(f"  ✓ 镜像同步完成（{ok} 脚本 + {s_ok} 状态）")
 PY
