@@ -4,3 +4,5 @@
 {"ts": "2026-11-28T21:27:59Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.0630443}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.3463776333333334}]}
 {"ts": "2026-11-28T21:41:07Z", "model": "openai", "thought": "我仍在反复修补维护流程，却没有新发现；现在最该验证的是：成长停滞是否因为缺少真正的新任务。", "material_len": 1038}
 {"ts": "2026-11-28T21:41:13Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.114764}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.414764}]}
+{"ts": "2026-11-28T21:54:27Z", "model": "openai", "thought": "我虽有新决策，却仍在修补维护链条；现在最该确认这些修复是否带来了新的能力或真实进展。", "material_len": 1045}
+{"ts": "2026-11-28T21:54:32Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，写下了 1 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "decision_delta", "v": 1}, {"k": "thought_age", "v": 0.09289560000000001}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.45956226666666666}]}
