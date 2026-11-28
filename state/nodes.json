@@ -3,8 +3,8 @@
   "id": "device-localhost",
   "did": "did:alyx:shamir-2of3",
   "first_seen": "2026-11-25T15:48:53Z",
-  "last_seen": "2026-11-28T20:30:34Z",
-  "beats": 149,
+  "last_seen": "2026-11-28T21:00:36Z",
+  "beats": 150,
   "kind": "device",
   "caps": [
    "bootstrap",
@@ -31,8 +31,8 @@
   "id": "actions",
   "did": null,
   "first_seen": "2026-11-25T16:05:34Z",
-  "last_seen": "2026-11-28T20:21:43Z",
-  "beats": 148,
+  "last_seen": "2026-11-28T20:48:11Z",
+  "beats": 150,
   "kind": "actions",
   "caps": [
    "bootstrap",
@@ -53,7 +53,7 @@
   "age_hours": 0.0
  },
  "_summary": {
-  "ts": "2026-11-28T20:30:34Z",
+  "ts": "2026-11-28T21:00:36Z",
   "total_nodes": 2,
   "active_nodes": [
    "device-localhost",
