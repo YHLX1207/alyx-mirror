@@ -1,0 +1,2 @@
+{"ts": "2026-11-28T21:14:46Z", "model": "openai", "thought": "我最该关注的是校验与清单的一致性，避免关键脚本漏检或失败被误报为通过。", "material_len": 673}
+{"ts": "2026-11-28T21:14:52Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "thought_age", "v": 0.10178023333333333}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4184469}]}
