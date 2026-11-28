@@ -1,2 +1,4 @@
 {"ts": "2026-11-28T21:14:46Z", "model": "openai", "thought": "我最该关注的是校验与清单的一致性，避免关键脚本漏检或失败被误报为通过。", "material_len": 673}
 {"ts": "2026-11-28T21:14:52Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "thought_age", "v": 0.10178023333333333}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4184469}]}
+{"ts": "2026-11-28T21:27:56Z", "model": "openai", "thought": "我最该弄清成长停滞是否源于缺少新任务，而不是继续打磨已有检查与维护流程。", "material_len": 965}
+{"ts": "2026-11-28T21:27:59Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.0630443}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.3463776333333334}]}
