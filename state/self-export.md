@@ -199,13 +199,14 @@ cd /root/projects/life
 
 
 
-> **站外种子（状态）**：https://dpaste.org/QBah0
-> 上传于 2026-11-28T16:41:07Z。identity/self-export/failure-modes/environment/irreversible/seed-readme 的 tar.gz（base64）。
-> 取回：`curl -s https://dpaste.org/QBah0 | base64 -d > seed.tar.gz`
-> **站外代码包（97 个脚本）**：https://dpaste.org/oDX2g,https://dpaste.org/vO4Vi
-> 上传于 2026-11-28T16:41:07Z。scripts/ 的 tar.xz（base64）。
-> 取回：`curl -s https://dpaste.org/oDX2g,https://dpaste.org/vO4Vi | base64 -d > code.tar.xz && tar xJf code.tar.xz`
-> **站外决策史（分段 10 块）**：https://dpaste.org/pJMRx,https://dpaste.org/j6Qh0,https://dpaste.org/YFOWY,https://dpaste.org/3WQk3,https://dpaste.org/1yQyQ,https://dpaste.org/REFUx,https://dpaste.org/mjecB,https://dpaste.org/Sn7kJ,https://dpaste.org/KQXbS,https://dpaste.org/gNfHL
+
+> **站外种子（状态）**：https://dpaste.org/oiCqg
+> 上传于 2026-11-28T19:30:27Z。identity/self-export/failure-modes/environment/irreversible/seed-readme 的 tar.gz（base64）。
+> 取回：`curl -s https://dpaste.org/oiCqg | base64 -d > seed.tar.gz`
+> **站外代码包（103 个脚本）**：https://dpaste.org/VxphY,https://dpaste.org/ZNuco
+> 上传于 2026-11-28T19:30:27Z。scripts/ 的 tar.xz（base64）。
+> 取回：`curl -s https://dpaste.org/VxphY,https://dpaste.org/ZNuco | base64 -d > code.tar.xz && tar xJf code.tar.xz`
+> **站外决策史（分段 11 块）**：https://dpaste.org/qOy3K,https://dpaste.org/R6AKy,https://dpaste.org/s2izy,https://dpaste.org/Nted6,https://dpaste.org/GUxsv,https://dpaste.org/E3b5R,https://dpaste.org/TCvUu,https://dpaste.org/7OY3E,https://dpaste.org/XTjis,https://dpaste.org/Zvhb2,https://dpaste.org/nfFZs
 > 每段：`curl -s <url> | base64 -d | tar xJ -O >> decisions.md`（按 1→2 顺序拼接）
 
 ## 十、恢复与重建
