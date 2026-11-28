@@ -6,3 +6,5 @@
 {"ts": "2026-11-28T21:41:13Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.114764}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.414764}]}
 {"ts": "2026-11-28T21:54:27Z", "model": "openai", "thought": "我虽有新决策，却仍在修补维护链条；现在最该确认这些修复是否带来了新的能力或真实进展。", "material_len": 1045}
 {"ts": "2026-11-28T21:54:32Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，写下了 1 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "decision_delta", "v": 1}, {"k": "thought_age", "v": 0.09289560000000001}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.45956226666666666}]}
+{"ts": "2026-11-28T22:07:37Z", "model": "openai", "thought": "我仍在修补维护链条，却看不到心跳是否真正恢复；该先确认它为何始终没有记录。", "material_len": 1043}
+{"ts": "2026-11-28T22:07:41Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，写下了 1 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "decision_delta", "v": 1}, {"k": "thought_age", "v": 0.07625593333333333}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.35958926666666663}]}
