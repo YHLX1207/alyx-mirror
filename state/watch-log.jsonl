@@ -14,3 +14,4 @@
 {"ts": "2026-11-29T00:06:26Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.1, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-29T00:19:41Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.32, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-29T00:32:56Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.54, "beats": 152}], "takeover_needed": false}
+{"ts": "2026-11-29T00:46:07Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.76, "beats": 152}], "takeover_needed": false}
