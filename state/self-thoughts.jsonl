@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T00:59:27Z", "model": "openai", "thought": "我该追查设备守护心跳为何持续缺失，确认这是否意味着本地健康状态已无法被可靠监测。", "material_len": 1082}
 {"ts": "2026-11-29T00:59:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09599535}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.41266201666666663}]}
 {"ts": "2026-11-29T01:12:39Z", "model": "openai", "thought": "我该先确认设备守护心跳缺失是否仍在发生，并弄清它是否让本地健康状态失去可靠监测。", "material_len": 1090}
 {"ts": "2026-11-29T01:12:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.10126750000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.41793416666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-29T22:33:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22258550000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48925216666666665}]}
 {"ts": "2026-11-29T22:46:36Z", "model": "openai", "thought": "我应追查最近对站外链上传补重试的修复是否覆盖失败场景，避免 CI 再次静默落后。", "material_len": 1118}
 {"ts": "2026-11-29T22:46:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1783762}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4117095333333333}]}
+{"ts": "2026-11-29T22:59:52Z", "model": "openai", "thought": "我应核实最近补上的站外链上传重试，是否经真实失败场景验证，而不只是在 CI 中看起来通过。", "material_len": 1121}
