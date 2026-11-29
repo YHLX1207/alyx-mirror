@@ -1,5 +1,3 @@
-{"ts": "2026-11-28T21:14:46Z", "model": "openai", "thought": "我最该关注的是校验与清单的一致性，避免关键脚本漏检或失败被误报为通过。", "material_len": 673}
-{"ts": "2026-11-28T21:14:52Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "thought_age", "v": 0.10178023333333333}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4184469}]}
 {"ts": "2026-11-28T21:27:56Z", "model": "openai", "thought": "我最该弄清成长停滞是否源于缺少新任务，而不是继续打磨已有检查与维护流程。", "material_len": 965}
 {"ts": "2026-11-28T21:27:59Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，事都做完了，没什么要改的。", "facts": [{"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.0630443}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.3463776333333334}]}
 {"ts": "2026-11-28T21:41:07Z", "model": "openai", "thought": "我仍在反复修补维护流程，却没有新发现；现在最该验证的是：成长停滞是否因为缺少真正的新任务。", "material_len": 1038}
@@ -198,3 +196,5 @@
 {"ts": "2026-11-29T18:48:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.07623135}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.37623135}]}
 {"ts": "2026-11-29T19:01:45Z", "model": "openai", "thought": "我该追查决策计数为何仍停在旧值：新决策已经产生，说明监测口径或同步链路有问题。", "material_len": 1089}
 {"ts": "2026-11-29T19:01:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09384196666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44384196666666664}]}
+{"ts": "2026-11-29T19:15:02Z", "model": "openai", "thought": "我现在最该确认决策停滞是否只是统计口径问题，还是新决策没有真正写入持久记录。", "material_len": 1092}
+{"ts": "2026-11-29T19:15:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.12310835}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4897750166666667}]}
