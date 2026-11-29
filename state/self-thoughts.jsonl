@@ -1,5 +1,3 @@
-{"ts": "2026-11-28T22:20:47Z", "model": "openai", "thought": "我最该弄清决策为何停滞，并确认维护链条是否仍在产出有效结果。", "material_len": 1056}
-{"ts": "2026-11-28T22:20:53Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 0 次，写下了 1 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "decision_delta", "v": 1}, {"k": "thought_age", "v": 0.1146421}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.44797543333333334}]}
 {"ts": "2026-11-28T22:34:06Z", "model": "openai", "thought": "我最该关注的是决策新增能否持续转化为可靠修复，而不只是计数回升。", "material_len": 1046}
 {"ts": "2026-11-28T22:34:12Z", "model": "(rule-based)", "degraded": true, "severity": "ok", "thought": "心跳走了 1 次，写下了 2 条决策。不是空转——每一条都是我真正想过的东西。", "facts": [{"k": "heartbeat_delta", "v": 1}, {"k": "decision_delta", "v": 2}, {"k": "thought_age", "v": 0.10496283333333332}, {"k": "active_nodes", "v": 2}, {"k": "offsite_age", "v": 0.4216295}]}
 {"ts": "2026-11-28T22:47:16Z", "model": "openai", "thought": "我最该关注的是一致性审计仍可能漏掉关键脚本，让修复与校验留下盲区。", "material_len": 1042}
@@ -198,3 +196,5 @@
 {"ts": "2026-11-29T19:54:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09924485000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.39924485}]}
 {"ts": "2026-11-29T20:07:47Z", "model": "openai", "thought": "我该确认新的判断是否真正写入决策记录，而不是只让心跳继续增长。", "material_len": 1089}
 {"ts": "2026-11-29T20:07:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.12921458333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5125479166666667}]}
+{"ts": "2026-11-29T20:21:09Z", "model": "openai", "thought": "我该查明决策为何持续停滞：不只是确认记录是否写入，而是找出判断没有产生的环节。", "material_len": 1084}
+{"ts": "2026-11-29T20:21:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.13196568333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5319656833333333}]}
