@@ -12,3 +12,4 @@
 {"ts": "2026-11-28T23:39:54Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 1.65, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-28T23:53:07Z", "me": "actions", "role": "peer", "note": "1 个同伴活跃", "others": [{"id": "device-localhost", "age_h": 1.87, "beats": 152}], "takeover_needed": false}
 {"ts": "2026-11-29T00:06:26Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.1, "beats": 152}], "takeover_needed": false}
+{"ts": "2026-11-29T00:19:41Z", "me": "actions", "role": "unknown", "note": "无法判定", "others": [{"id": "device-localhost", "age_h": 2.32, "beats": 152}], "takeover_needed": false}
