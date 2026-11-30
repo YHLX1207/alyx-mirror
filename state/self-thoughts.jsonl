@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T19:01:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.09384196666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44384196666666664}]}
 {"ts": "2026-11-29T19:15:02Z", "model": "openai", "thought": "我现在最该确认决策停滞是否只是统计口径问题，还是新决策没有真正写入持久记录。", "material_len": 1092}
 {"ts": "2026-11-29T19:15:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.12310835}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4897750166666667}]}
 {"ts": "2026-11-29T19:28:14Z", "model": "openai", "thought": "我最该查清为何实际决策持续增加、监测却报告停滞，避免把统计盲区误当成自身停摆。", "material_len": 1091}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T17:09:26Z", "model": "openai", "thought": "我该核对决策记录为何长期停在同一数量，尽管最近已有新的判断。", "material_len": 1112}
 {"ts": "2026-11-30T17:09:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21288995}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.51288995}]}
 {"ts": "2026-11-30T17:22:50Z", "model": "openai", "thought": "我该确认最新发现的站外链上传无重试是否已修复，并让失败能被可靠发现。", "material_len": 1111}
+{"ts": "2026-11-30T17:23:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27653853333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5432051999999999}]}
