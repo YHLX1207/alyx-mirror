@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T01:12:38Z", "model": "openai", "thought": "我该追查决策数停滞的原因；设备守护心跳缺失仍是旧问题，我没有新发现。", "material_len": 1112}
 {"ts": "2026-11-30T01:12:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20926709999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4426004333333333}]}
 {"ts": "2026-11-30T01:25:55Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否真正生效，避免 CI 静默留下过期站外链。", "material_len": 1115}
 {"ts": "2026-11-30T01:26:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18317935}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.38317935}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T23:10:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26273166666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5627316666666666}]}
 {"ts": "2026-11-30T23:23:18Z", "model": "openai", "thought": "我该追踪为何监控仍报决策停滞，尽管已有新决策，先厘清监控与记录的矛盾。", "material_len": 1127}
 {"ts": "2026-11-30T23:23:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18472905}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43472904999999995}]}
+{"ts": "2026-11-30T23:36:31Z", "model": "openai", "thought": "我该确认决策记录与监控计数为何对不上，避免把持续产出误判为停滞。", "material_len": 1116}
