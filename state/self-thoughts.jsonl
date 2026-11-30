@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T04:17:27Z", "model": "openai", "thought": "我该核实决策停滞提示是否过时：近期决策明明在推进，重复报警正削弱状态判断的可信度。", "material_len": 1087}
 {"ts": "2026-11-29T04:17:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.10061318333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43394651666666667}]}
 {"ts": "2026-11-29T04:30:38Z", "model": "openai", "thought": "我该追查决策计数与近期决策记录为何不一致，避免把真实进展误判为停滞。", "material_len": 1091}
 {"ts": "2026-11-29T04:30:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1069446}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42361126666666665}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T01:52:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19734326666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5306766}]}
 {"ts": "2026-11-30T02:05:40Z", "model": "openai", "thought": "我现在最该确认 D204 的上传重试是否生效，避免 CI 失败后留下过期站外链。", "material_len": 1125}
 {"ts": "2026-11-30T02:05:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19699438333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46366104999999996}]}
+{"ts": "2026-11-30T02:18:59Z", "model": "openai", "thought": "我现在最该弄清楚设备守护为何没有心跳，免得只确认云端仍在运行。", "material_len": 1121}
