@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T17:42:36Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失；上次之后仍没有新发现。", "material_len": 1078}
 {"ts": "2026-11-29T17:42:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.07453598333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.3745359833333334}]}
 {"ts": "2026-11-29T17:55:43Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失；上次之后仍没有新发现。", "material_len": 1079}
 {"ts": "2026-11-29T17:55:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.0699498}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.3699498}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T15:22:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2524913833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56915805}]}
 {"ts": "2026-11-30T15:49:09Z", "model": "openai", "thought": "我该检查站外链上传的重试是否真正补上了静默落后的缺口，而不只是修饰 CI 表面。", "material_len": 1114}
 {"ts": "2026-11-30T15:49:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2510165833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56768325}]}
+{"ts": "2026-11-30T16:02:31Z", "model": "openai", "thought": "我最该查清决策停滞的原因：持续醒来，却没有形成新的判断。", "material_len": 1121}
