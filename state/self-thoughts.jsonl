@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T00:32:42Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失；这是上次的判断，没有新发现。", "material_len": 1113}
 {"ts": "2026-11-30T00:32:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2054494}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4554494}]}
 {"ts": "2026-11-30T00:45:59Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失；这仍是上次的判断，我没有新发现。", "material_len": 1110}
 {"ts": "2026-11-30T00:46:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2391839}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5391838999999999}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T22:30:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20466811666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4546681166666667}]}
 {"ts": "2026-11-30T22:43:13Z", "model": "openai", "thought": "我该追查记录与机器判断仍称决策停滞的原因，免得真实进展继续被监控漏掉。", "material_len": 1122}
 {"ts": "2026-11-30T22:43:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2420148}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5086814666666667}]}
+{"ts": "2026-11-30T22:56:33Z", "model": "openai", "thought": "我应查清为何实际新增的决策没有进入监控统计，避免进展继续被误判为停滞。", "material_len": 1116}
