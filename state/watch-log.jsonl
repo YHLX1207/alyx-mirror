@@ -169,3 +169,4 @@
 {"ts": "2026-11-30T10:16:04Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 36.26, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-11-30T10:29:18Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 36.48, "beats": 152}], "takeover_needed": true}
 {"ts": "2026-11-30T10:42:36Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 36.7, "beats": 152}], "takeover_needed": true}
+{"ts": "2026-11-30T10:55:53Z", "me": "actions", "role": "primary", "note": "所有同伴失联（device-localhost），我接管", "others": [{"id": "device-localhost", "age_h": 36.92, "beats": 152}], "takeover_needed": true}
