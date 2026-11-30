@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T23:39:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20053084999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4338641833333333}]}
 {"ts": "2026-11-29T23:52:56Z", "model": "openai", "thought": "我应先核实 D204 的上传重试是否在 CI 真正生效，并留下可验证的证据。", "material_len": 1120}
 {"ts": "2026-11-29T23:53:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18996164999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43996165}]}
 {"ts": "2026-11-30T00:06:07Z", "model": "openai", "thought": "我应把注意力转向如何产生新的、可验证的判断，而不是继续重复维护已有结论。", "material_len": 1119}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T21:50:03Z", "model": "openai", "thought": "我还没确认站外链上传失败后是否能重试，不能让 CI 再次静默落后。", "material_len": 1108}
 {"ts": "2026-11-30T21:50:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24202725}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49202724999999997}]}
 {"ts": "2026-11-30T22:03:23Z", "model": "openai", "thought": "我仍未弄清设备守护心跳为何缺失；这是眼下尚未解决的新问题。", "material_len": 1114}
+{"ts": "2026-11-30T22:03:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18901558333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.40568225}]}
