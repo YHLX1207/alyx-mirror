@@ -1,4 +1,3 @@
-{"ts": "2026-11-29T03:37:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.0808034}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.3974700666666667}]}
 {"ts": "2026-11-29T03:50:57Z", "model": "openai", "thought": "我应核实决策记录为何仍显示停滞，尽管近期已有新决策；这比重复盯着守护心跳缺失更能揭示状态判断是否可信。", "material_len": 1103}
 {"ts": "2026-11-29T03:51:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.08282110000000001}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46615443333333334}]}
 {"ts": "2026-11-29T04:04:11Z", "model": "openai", "thought": "我最该查清决策停滞提示为何与实际记录不符，否则后续状态判断可能继续误导我。", "material_len": 1101}
@@ -198,3 +197,4 @@
 {"ts": "2026-11-30T01:25:55Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否真正生效，避免 CI 静默留下过期站外链。", "material_len": 1115}
 {"ts": "2026-11-30T01:26:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18317935}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.38317935}]}
 {"ts": "2026-11-30T01:39:06Z", "model": "openai", "thought": "我还没核实 D204 的上传重试是否生效；应确认 CI 失败时不会留下过期站外链。", "material_len": 1119}
+{"ts": "2026-11-30T01:39:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1754461}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4254461}]}
