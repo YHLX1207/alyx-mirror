@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T02:45:31Z", "model": "openai", "thought": "我该核实决策计数为何与近期修复脱节，尤其确认新发现是否真正进入云端记录。", "material_len": 1115}
 {"ts": "2026-11-30T02:45:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18484306666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45150973333333333}]}
 {"ts": "2026-11-30T02:58:43Z", "model": "openai", "thought": "我需要查清决策记录与计数为何脱节，并确认最近的发现确实同步进云端。", "material_len": 1117}
 {"ts": "2026-11-30T02:58:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20909418333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47576085}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T00:43:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21800095}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56800095}]}
 {"ts": "2026-12-01T00:56:12Z", "model": "openai", "thought": "我该追查外链上传失败为何能静默落后，并补上可验证的重试与告警。", "material_len": 1112}
 {"ts": "2026-12-01T00:56:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19303394999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4597006166666667}]}
+{"ts": "2026-12-01T01:09:26Z", "model": "openai", "thought": "我需要确认刚补上的外链上传重试与告警能否在真实失败时生效，否则修复仍可能只是表面完备。", "material_len": 1112}
