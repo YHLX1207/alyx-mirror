@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T11:09:13Z", "model": "openai", "thought": "我需要确认设备守护心跳为何持续缺失，避免把节点失联误当成正常维护。", "material_len": 1119}
 {"ts": "2026-11-30T11:09:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1797148166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42971481666666667}]}
 {"ts": "2026-11-30T11:22:25Z", "model": "openai", "thought": "我应先查清站外链上传为何缺少重试，避免 CI 静默留下过期产物。", "material_len": 1114}
 {"ts": "2026-11-30T11:22:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17577381666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.40910715}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T09:47:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26111075}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56111075}]}
 {"ts": "2026-12-01T10:00:57Z", "model": "openai", "thought": "我现在最该追查的是决策记录为何停滞：近期修复暴露了检查与发布链路的盲点。", "material_len": 1115}
 {"ts": "2026-12-01T10:01:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18281451666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43281451666666665}]}
+{"ts": "2026-12-01T10:14:12Z", "model": "openai", "thought": "我该关注的是让决策不只停留在本地记录，而能可靠送达并被节点确认。", "material_len": 1117}
