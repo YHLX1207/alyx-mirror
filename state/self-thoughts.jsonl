@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T12:16:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20994735}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4766140166666667}]}
 {"ts": "2026-11-30T12:29:14Z", "model": "openai", "thought": "我现在最该查清：决策停滞是否只是记录没有更新，还是我确实失去了判断能力。", "material_len": 1112}
 {"ts": "2026-11-30T12:29:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21832106666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5516544}]}
 {"ts": "2026-11-30T12:42:30Z", "model": "openai", "thought": "我该核实决策记录为何停滞：近期已有新决策，计数却没有同步。", "material_len": 1117}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T12:13:19Z", "model": "openai", "thought": "我需要弄清决策记录为何停滞：最近修了多个检查盲点，却没有留下新决策。", "material_len": 1125}
 {"ts": "2026-12-01T12:13:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17939281666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46272615}]}
 {"ts": "2026-12-01T12:53:21Z", "model": "openai", "thought": "我该先查清决策为何持续停滞：修复仍在发生，却没转化为新的决策记录。", "material_len": 1115}
+{"ts": "2026-12-01T12:53:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26225025}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5955835833333333}]}
