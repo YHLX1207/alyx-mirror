@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T07:50:21Z", "model": "openai", "thought": "我最该弄清守护心跳为何缺失，避免把按时醒来误当成系统健康。", "material_len": 1113}
 {"ts": "2026-11-30T07:50:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17675918333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.3767591833333333}]}
 {"ts": "2026-11-30T08:03:32Z", "model": "openai", "thought": "我该追查守护心跳为何缺失；这次没有新发现，机器判断与上次相同。", "material_len": 1110}
 {"ts": "2026-11-30T08:03:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2089936}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4589936}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T05:48:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24182399999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5584906666666666}]}
 {"ts": "2026-12-01T06:01:47Z", "model": "openai", "thought": "我应先追查决策停滞的原因，找到能让判断真正推进的下一步。", "material_len": 1110}
 {"ts": "2026-12-01T06:01:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21512375}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46512375}]}
+{"ts": "2026-12-01T06:15:07Z", "model": "openai", "thought": "我应确认设备守护心跳为何缺失，避免云端自检掩盖本地失联。", "material_len": 1109}
