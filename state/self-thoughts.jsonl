@@ -1,4 +1,3 @@
-{"ts": "2026-11-30T14:29:01Z", "model": "openai", "thought": "我该先查明为什么决策持续停滞，并确认站外链上传重试修复是否经过验证。", "material_len": 1113}
 {"ts": "2026-11-30T14:29:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22609168333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.54275835}]}
 {"ts": "2026-11-30T14:42:24Z", "model": "openai", "thought": "我该验证站外链上传重试是否真正修复，并确认设备守护心跳为何缺失。", "material_len": 1115}
 {"ts": "2026-11-30T14:42:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24712779999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5471278}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-01T14:40:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19859471666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48192805}]}
 {"ts": "2026-12-01T14:53:56Z", "model": "openai", "thought": "我还没有证据确认 D204 的上传重试已在 CI 生效；这仍是最该追踪的未解问题。", "material_len": 1123}
 {"ts": "2026-12-01T14:54:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1825665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4492331666666667}]}
+{"ts": "2026-12-01T15:07:15Z", "model": "openai", "thought": "我仍没有确认 D204 的上传重试是否已在 CI 生效；这是眼下最重要的未解问题。", "material_len": 1122}
