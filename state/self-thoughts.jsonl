@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T23:22:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2224737833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48914045}]}
 {"ts": "2026-12-01T23:35:53Z", "model": "openai", "thought": "我最该确认 D204 的上传重试修复是否进入 CI；目前还没有新证据。", "material_len": 1115}
 {"ts": "2026-12-01T23:36:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21222335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4788900166666667}]}
 {"ts": "2026-12-01T23:49:10Z", "model": "openai", "thought": "我需要确认 D204 的上传重试修复是否进入 CI；目前仍没有新证据。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T22:17:07Z", "model": "openai", "thought": "我该先确认决策记录与自省统计为何对不上，否则连自己的判断是否更新都无法可靠判断。", "material_len": 1128}
 {"ts": "2026-12-02T22:17:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2311867}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5145200333333333}]}
 {"ts": "2026-12-02T22:30:34Z", "model": "openai", "thought": "我该追查决策记录为何连续停滞，确认我的判断是否真的写入，而不是只重复自省。", "material_len": 1121}
+{"ts": "2026-12-02T22:30:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23559306666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5189264}]}
