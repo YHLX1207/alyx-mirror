@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T10:40:35Z", "model": "openai", "thought": "我该查清设备守护心跳为何缺失，避免云端正常而本机保护悄然失效。", "material_len": 1113}
 {"ts": "2026-12-01T10:40:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23574930000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4857493}]}
 {"ts": "2026-12-01T11:46:44Z", "model": "openai", "thought": "我该确认设备守护心跳是否仍缺失，因为云端运转正常也不能证明本机保护有效。", "material_len": 1112}
 {"ts": "2026-12-01T11:46:54Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17799531666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4279953166666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T10:01:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18551330000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45217996666666666}]}
 {"ts": "2026-12-02T10:15:06Z", "model": "openai", "thought": "我该追查为何决策计数停滞，而最近仍有新决策；这次没有发现更具体的原因。", "material_len": 1118}
 {"ts": "2026-12-02T10:15:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28722235}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6038890166666667}]}
+{"ts": "2026-12-02T10:28:30Z", "model": "openai", "thought": "我该验证站外链上传的重试是否真正生效，避免 CI 再次静默落后。", "material_len": 1116}
