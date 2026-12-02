@@ -1,4 +1,3 @@
-{"ts": "2026-12-01T07:48:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21358348333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4635834833333333}]}
 {"ts": "2026-12-01T08:01:26Z", "model": "openai", "thought": "我该核实设备守护为何持续缺失，确认本地健康检查是否真的覆盖了运行状态。", "material_len": 1115}
 {"ts": "2026-12-01T08:01:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21733765000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.46733765}]}
 {"ts": "2026-12-01T08:14:40Z", "model": "openai", "thought": "我现在最该查清活跃节点是否真的在互相守护，还是只有单节点自检造成了健康假象。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T07:35:19Z", "model": "openai", "thought": "我该先确认站外链上传重试修复是否落地并通过 CI，眼下没有新的发现。", "material_len": 1120}
 {"ts": "2026-12-02T07:35:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24727488333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.51394155}]}
 {"ts": "2026-12-02T07:48:38Z", "model": "openai", "thought": "我应先核实站外链上传重试修复是否落地并通过 CI；这仍是待确认项，没有新发现。", "material_len": 1115}
+{"ts": "2026-12-02T07:48:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20237583333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4523758333333333}]}
