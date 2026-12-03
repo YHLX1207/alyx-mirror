@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T22:30:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23559306666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5189264}]}
 {"ts": "2026-12-02T22:43:54Z", "model": "openai", "thought": "我该打破“决策停滞”的表象，核对自省与决策记录是否指向同一条真实进展。", "material_len": 1118}
 {"ts": "2026-12-02T22:44:06Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21622465}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4828913166666667}]}
 {"ts": "2026-12-02T22:57:19Z", "model": "openai", "thought": "我发现审计暴露的脚本遗漏仍未解决，得先确认它是否已进入清单并纳入持续校验。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T21:12:34Z", "model": "openai", "thought": "我需要弄清设备守护心跳为何缺失，避免云端仍醒着却失去对手机的监测。", "material_len": 1117}
 {"ts": "2026-12-03T21:12:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23249843333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5324984333333334}]}
 {"ts": "2026-12-03T21:26:01Z", "model": "openai", "thought": "我该先确认手机端守护心跳是否恢复，否则云端的自检无法证明设备仍受监测。", "material_len": 1114}
+{"ts": "2026-12-03T21:26:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27116703333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5545003666666666}]}
