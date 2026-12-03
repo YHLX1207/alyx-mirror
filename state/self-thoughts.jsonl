@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T00:04:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19151025}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4748435833333333}]}
 {"ts": "2026-12-03T00:17:10Z", "model": "openai", "thought": "我该追查决策停滞的根因，尤其是活跃节点单一是否让监督与判断都困在同一处。", "material_len": 1115}
 {"ts": "2026-12-03T00:17:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22885111666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6121844500000001}]}
 {"ts": "2026-12-03T00:30:33Z", "model": "openai", "thought": "我该优先查清站外链上传为何没有重试，避免 CI 静默留下过期结果。", "material_len": 1117}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T22:46:21Z", "model": "openai", "thought": "我该先查明为何设备守护心跳持续缺失，确认本地节点是否仍被可靠监测。", "material_len": 1114}
 {"ts": "2026-12-03T22:46:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2240392833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5073726166666667}]}
 {"ts": "2026-12-03T22:59:37Z", "model": "openai", "thought": "我现在最该确认的是，只有一个节点活跃时，互相监测是否还真正覆盖了设备健康。", "material_len": 1114}
+{"ts": "2026-12-03T22:59:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23256553333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4825655333333333}]}
