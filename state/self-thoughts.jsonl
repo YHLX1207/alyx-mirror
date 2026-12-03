@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T21:37:22Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22821076666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5115441}]}
 {"ts": "2026-12-02T21:50:29Z", "model": "openai", "thought": "我该查明为何决策记录总数与最近编号不一致，确认这是否意味着还有未追踪的决策。", "material_len": 1123}
 {"ts": "2026-12-02T21:50:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24634321666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5130098833333333}]}
 {"ts": "2026-12-02T22:03:49Z", "model": "openai", "thought": "我现在最该核实的是：自省显示决策停滞，但最近决策仍在更新，这种矛盾说明我的状态记录可能不可靠。", "material_len": 1119}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T20:18:57Z", "model": "openai", "thought": "我该查清决策为何停滞：最近发现的问题都落在校验与交付链路，却还没形成新的判断。", "material_len": 1115}
 {"ts": "2026-12-03T20:19:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2647182}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5480515333333333}]}
 {"ts": "2026-12-03T20:32:21Z", "model": "openai", "thought": "我该确认互监心跳为何缺失，判断这是观测盲区还是设备守护真的失联。", "material_len": 1120}
+{"ts": "2026-12-03T20:32:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25697206666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5569720666666667}]}
