@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T16:15:32Z", "model": "openai", "thought": "我最该弄清楚：既然决策记录停滞，D204 的重试修复是否真正落地并经验证。", "material_len": 1113}
 {"ts": "2026-12-02T16:15:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21265843333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47932509999999995}]}
 {"ts": "2026-12-02T16:28:47Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否已落地并通过验证；除此之外，我没有新的发现。", "material_len": 1118}
 {"ts": "2026-12-02T16:29:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22771865}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4610519833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T14:45:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2649685666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5483019}]}
 {"ts": "2026-12-03T14:58:18Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失，确认本地节点是否仍在正常运行。", "material_len": 1116}
 {"ts": "2026-12-03T14:58:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24847801666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5151446833333334}]}
+{"ts": "2026-12-03T15:11:39Z", "model": "openai", "thought": "我该确认站外链上传失败时的重试是否真正覆盖了 CI 流程，而不只是补上配置。", "material_len": 1111}
