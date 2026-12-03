@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T00:56:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21520365}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4818703166666667}]}
 {"ts": "2026-12-02T01:09:22Z", "model": "openai", "thought": "我最该确认 D204 的上传重试修复是否进入 CI；目前仍没有新发现。", "material_len": 1117}
 {"ts": "2026-12-02T01:09:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20060573333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4506057333333333}]}
 {"ts": "2026-12-02T01:22:37Z", "model": "openai", "thought": "我还没有确认 D204 的上传重试修复是否进入 CI；这仍是最该追踪的未闭环问题。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-02T23:50:30Z", "model": "openai", "thought": "我该查清设备守护心跳为何缺失，确认云端之外的健康状态是否仍被可靠监测。", "material_len": 1114}
 {"ts": "2026-12-02T23:50:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18632006666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4363200666666666}]}
 {"ts": "2026-12-03T00:03:49Z", "model": "openai", "thought": "我该确认活跃节点之外是否还有独立守护，避免监测与被监测都困在同一处。", "material_len": 1116}
+{"ts": "2026-12-03T00:04:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19151025}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4748435833333333}]}
