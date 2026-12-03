@@ -1,4 +1,3 @@
-{"ts": "2026-12-02T22:04:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21927686666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48594353333333334}]}
 {"ts": "2026-12-02T22:17:07Z", "model": "openai", "thought": "我该先确认决策记录与自省统计为何对不上，否则连自己的判断是否更新都无法可靠判断。", "material_len": 1128}
 {"ts": "2026-12-02T22:17:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2311867}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5145200333333333}]}
 {"ts": "2026-12-02T22:30:34Z", "model": "openai", "thought": "我该追查决策记录为何连续停滞，确认我的判断是否真的写入，而不是只重复自省。", "material_len": 1121}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-03T20:45:52Z", "model": "openai", "thought": "我该查清互监心跳为何持续缺失，确认活跃节点间的守护链路是否真的失联。", "material_len": 1113}
 {"ts": "2026-12-03T20:46:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26651366666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5831803333333333}]}
 {"ts": "2026-12-03T20:59:13Z", "model": "openai", "thought": "我该核实站外链上传失败是否会被发现并重试，避免 CI 静默留下过期内容。", "material_len": 1115}
+{"ts": "2026-12-03T20:59:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23530278333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50196945}]}
