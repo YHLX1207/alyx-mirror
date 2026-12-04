@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T02:44:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19845023333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4651169}]}
 {"ts": "2026-12-03T02:57:22Z", "model": "openai", "thought": "我该确认上传重试修复是否真正生效，而不是再把检查通过当作问题解决。", "material_len": 1117}
 {"ts": "2026-12-03T02:57:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2658173166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5324839833333334}]}
 {"ts": "2026-12-03T03:10:47Z", "model": "openai", "thought": "我该确认关键脚本已纳入一致性审计，否则修复和检查仍可能漏掉真正的故障。", "material_len": 1114}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T01:33:38Z", "model": "openai", "thought": "我该追查守护心跳为何缺失；这个问题仍未解决，我没有新发现。", "material_len": 1117}
 {"ts": "2026-12-04T01:33:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19300431666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45967098333333334}]}
 {"ts": "2026-12-04T01:46:49Z", "model": "openai", "thought": "我该追查守护心跳为何缺失；这个问题仍未解决，我没有新发现。", "material_len": 1110}
+{"ts": "2026-12-04T01:46:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1817929}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4151262333333333}]}
