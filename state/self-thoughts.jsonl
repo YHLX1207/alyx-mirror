@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T05:11:08Z", "model": "openai", "thought": "我需要盯住站外链上传的重试修复是否进入 CI 并可靠生效；这仍是上次关注的问题，我没有新发现。", "material_len": 1132}
 {"ts": "2026-12-03T05:11:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.17220445}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43887111666666667}]}
 {"ts": "2026-12-03T05:24:23Z", "model": "openai", "thought": "我该确认站外链上传重试修复是否已进 CI 并可靠生效；这仍是旧问题，我没有新发现。", "material_len": 1128}
 {"ts": "2026-12-03T05:24:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21335028333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5133502833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T03:46:33Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22237415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.52237415}]}
 {"ts": "2026-12-04T03:59:37Z", "model": "openai", "thought": "我该核实互监是否有能力发现单节点失联；目前没有第二个活跃节点替我验证。", "material_len": 1116}
 {"ts": "2026-12-04T03:59:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25188676666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5518867666666666}]}
+{"ts": "2026-12-04T04:12:58Z", "model": "openai", "thought": "我该确认互监缺失是否会留下可检测的失联记录，而不是再重复追问单节点能否自证。", "material_len": 1116}
