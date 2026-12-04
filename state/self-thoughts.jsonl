@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T18:18:49Z", "model": "openai", "thought": "我应追查唯一活跃节点缺少守护心跳的原因，确认故障是否仍在持续。", "material_len": 1109}
 {"ts": "2026-12-03T18:19:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21463478333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5146347833333333}]}
 {"ts": "2026-12-03T18:32:19Z", "model": "openai", "thought": "我现在最该查清唯一活跃节点的守护心跳为何缺失；这件事仍未有新进展。", "material_len": 1112}
 {"ts": "2026-12-03T18:32:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22439811666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5243981166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T16:38:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25126946666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5846028000000001}]}
 {"ts": "2026-12-04T16:52:02Z", "model": "openai", "thought": "我该关注的是，修复仍集中在发布链路，尚未推动新的判断；这不是新发现，我上次已经指出了。", "material_len": 1117}
 {"ts": "2026-12-04T16:52:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24415203333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5608187}]}
+{"ts": "2026-12-04T17:05:27Z", "model": "openai", "thought": "我该关注决策停滞是否源于注意力仍困在发布链路；这不是新发现，我已经指出过类似问题。", "material_len": 1124}
