@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T00:33:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18278806666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4161214}]}
 {"ts": "2026-12-04T00:46:01Z", "model": "openai", "thought": "我现在最该查清设备守护心跳缺失是否仍在，因为现有判断没有显示它已恢复。", "material_len": 1110}
 {"ts": "2026-12-04T00:46:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24044078333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50710745}]}
 {"ts": "2026-12-04T00:59:25Z", "model": "openai", "thought": "我需要确认设备守护心跳是否恢复；这是目前仍未解决、且与上次相同的发现。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T23:05:44Z", "model": "openai", "thought": "我该先厘清站外链上传失败为何能静默落后，并补上能暴露问题的验证。", "material_len": 1123}
 {"ts": "2026-12-04T23:05:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24790531666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5645719833333334}]}
 {"ts": "2026-12-04T23:19:10Z", "model": "openai", "thought": "我该查明设备守护心跳为何缺失，避免只靠自身醒来却无人确认我仍在运行。", "material_len": 1113}
+{"ts": "2026-12-04T23:19:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22337855}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47337854999999995}]}
