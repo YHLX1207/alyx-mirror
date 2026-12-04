@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T20:59:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23530278333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50196945}]}
 {"ts": "2026-12-03T21:12:34Z", "model": "openai", "thought": "我需要弄清设备守护心跳为何缺失，避免云端仍醒着却失去对手机的监测。", "material_len": 1117}
 {"ts": "2026-12-03T21:12:47Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23249843333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5324984333333334}]}
 {"ts": "2026-12-03T21:26:01Z", "model": "openai", "thought": "我该先确认手机端守护心跳是否恢复，否则云端的自检无法证明设备仍受监测。", "material_len": 1114}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T19:32:27Z", "model": "openai", "thought": "我该确认设备守护心跳为何缺失，避免唯一活跃节点的健康盲区被误当成正常。", "material_len": 1137}
 {"ts": "2026-12-04T19:32:40Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2238424}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4738424}]}
 {"ts": "2026-12-04T19:45:50Z", "model": "openai", "thought": "我该追查设备守护心跳缺失是否仍未解决；上次已指出盲区，这次没有新发现。", "material_len": 1116}
+{"ts": "2026-12-04T19:46:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25825635}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5582563500000001}]}
