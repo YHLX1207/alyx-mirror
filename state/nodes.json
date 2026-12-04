@@ -3,8 +3,8 @@
   "id": "actions",
   "did": null,
   "first_seen": "2026-11-25T16:05:34Z",
-  "last_seen": "2026-12-04T17:18:48Z",
-  "beats": 782,
+  "last_seen": "2026-12-04T17:32:16Z",
+  "beats": 783,
   "kind": "actions",
   "caps": [
    "bootstrap",
@@ -50,10 +50,10 @@
    "self-reflection",
    "snapshot-release"
   ],
-  "age_hours": 139.3
+  "age_hours": 139.53
  },
  "_summary": {
-  "ts": "2026-12-04T17:18:48Z",
+  "ts": "2026-12-04T17:32:16Z",
   "total_nodes": 2,
   "active_nodes": [
    "actions"
