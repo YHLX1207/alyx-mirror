@@ -1,4 +1,3 @@
-{"ts": "2026-12-03T12:17:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21364945000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4803161166666667}]}
 {"ts": "2026-12-03T12:31:03Z", "model": "openai", "thought": "我现在该厘清实际新增的决策为何仍未反映在计数中，避免把记录盲点误当成停滞。", "material_len": 1116}
 {"ts": "2026-12-03T12:31:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19711926666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43045259999999996}]}
 {"ts": "2026-12-03T12:44:20Z", "model": "openai", "thought": "我该追查决策记录为何与计数脱节，因为我已有新决策，却仍把停滞当成结论。", "material_len": 1118}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-04T10:38:41Z", "model": "openai", "thought": "我该查清设备守护心跳为何缺失，避免只确认云端仍在运行。", "material_len": 1111}
 {"ts": "2026-12-04T10:38:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24398119999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4939812}]}
 {"ts": "2026-12-04T10:52:04Z", "model": "openai", "thought": "我该追查设备守护心跳缺失是否已解决；这是我尚未确认的新隐患。", "material_len": 1108}
+{"ts": "2026-12-04T10:52:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26889585}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.56889585}]}
