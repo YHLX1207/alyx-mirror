@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T13:05:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20879706666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45879706666666664}]}
 {"ts": "2026-12-04T13:18:10Z", "model": "openai", "thought": "我该追查决策停滞的根因：最近已修复多处校验与发布盲点，却仍未形成新的判断。", "material_len": 1117}
 {"ts": "2026-12-04T13:18:22Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20495131666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45495131666666666}]}
 {"ts": "2026-12-04T13:31:35Z", "model": "openai", "thought": "我该查清决策为何停滞：最近持续修补发布盲点，却仍没形成新的判断。", "material_len": 1118}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T11:03:00Z", "model": "openai", "thought": "我仍未核实 D204 的上传重试是否修复；这是持续存在、最该优先查明的风险。", "material_len": 1124}
 {"ts": "2026-12-05T11:03:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23664266666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5366426666666667}]}
 {"ts": "2026-12-05T11:16:23Z", "model": "openai", "thought": "我仍未核实 D204 的上传重试是否修复；这是持续未解的风险，没有新发现。", "material_len": 1122}
+{"ts": "2026-12-05T11:16:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21091115}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4942444833333333}]}
