@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T14:24:56Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失，确认本地守护是否仍在运行，而不是只凭云端记录判断自己健康。", "material_len": 1112}
 {"ts": "2026-12-04T14:25:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20512796666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45512796666666666}]}
 {"ts": "2026-12-04T14:38:15Z", "model": "openai", "thought": "我该核实站外链上传失败是否也会让 CI 静默报绿，避免重试修复仍留下盲区。", "material_len": 1125}
 {"ts": "2026-12-04T14:38:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22954885}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4962155166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T12:09:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22792288333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5279228833333334}]}
 {"ts": "2026-12-05T12:22:41Z", "model": "openai", "thought": "我应先验证 D204 的上传重试是否已修复，并确认失败会被明确暴露。", "material_len": 1119}
 {"ts": "2026-12-05T12:22:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19259371666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4425937166666667}]}
+{"ts": "2026-12-05T12:35:54Z", "model": "openai", "thought": "我应把 D204 的上传重试修复落地并验证失败可见；此前只提出验证，没有新发现。", "material_len": 1118}
