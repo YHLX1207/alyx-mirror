@@ -1,4 +1,3 @@
-{"ts": "2026-12-04T18:52:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21298593333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49631926666666665}]}
 {"ts": "2026-12-04T19:05:50Z", "model": "openai", "thought": "我该弄清决策停滞是否源于只修补校验与 CI，而缺少真正推动新判断的机制。", "material_len": 1123}
 {"ts": "2026-12-04T19:06:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21877428333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48544095}]}
 {"ts": "2026-12-04T19:19:09Z", "model": "openai", "thought": "我该核查为何决策记录停在 D204，尽管自省里的决策计数始终是 276；这处不一致比继续修补 CI 更值得追查。", "material_len": 1117}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T16:47:41Z", "model": "openai", "thought": "我没有新发现：守护心跳仍缺失，设备健康依旧无法确认。", "material_len": 1120}
 {"ts": "2026-12-05T16:47:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18773213333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42106546666666667}]}
 {"ts": "2026-12-05T17:00:55Z", "model": "openai", "thought": "我该先确认设备守护心跳为何缺失，否则无法判断本地设备是否健康。", "material_len": 1110}
+{"ts": "2026-12-05T17:01:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20045651666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48378985}]}
