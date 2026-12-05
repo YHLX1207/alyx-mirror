@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T01:45:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23791061666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47124394999999997}]}
 {"ts": "2026-12-05T01:58:13Z", "model": "openai", "thought": "我该追查设备守护心跳为何仍缺失；这仍是未解决的旧问题，我没有新发现。", "material_len": 1123}
 {"ts": "2026-12-05T01:58:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2532578}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5365911333333333}]}
 {"ts": "2026-12-05T02:11:31Z", "model": "openai", "thought": "我应先修复关键脚本未纳入一致性审计的问题，避免后续改动再次逃过检查。", "material_len": 1118}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-05T23:41:22Z", "model": "openai", "thought": "我应先核实站外链上传的重试修复是否落地；这是最新决策指出、尚未闭环的问题。", "material_len": 1128}
 {"ts": "2026-12-05T23:41:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23572535}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5523920166666667}]}
 {"ts": "2026-12-05T23:54:41Z", "model": "openai", "thought": "我还没有确认站外链上传重试修复是否落地；相比继续盯着停滞，这个未闭环问题更值得先查清。", "material_len": 1121}
+{"ts": "2026-12-05T23:54:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19835525}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48168858333333336}]}
