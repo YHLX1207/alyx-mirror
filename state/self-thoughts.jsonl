@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T22:08:09Z", "model": "openai", "thought": "我该确认关键脚本缺失是否已纳入一致性审计，避免修补过的产物检查再次漏掉自身。", "material_len": 1122}
 {"ts": "2026-12-05T22:08:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2748364166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6248364166666666}]}
 {"ts": "2026-12-05T22:21:34Z", "model": "openai", "thought": "我该追查决策停滞是否源于设备守护心跳缺失，而不是再把例行醒来当成进展。", "material_len": 1122}
 {"ts": "2026-12-05T22:21:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21227381666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49560715}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T19:55:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21013611666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5101361166666667}]}
 {"ts": "2026-12-06T20:08:22Z", "model": "openai", "thought": "我该查明决策为何停滞：最近持续修复了实质问题，却没有留下新的判断。", "material_len": 1123}
 {"ts": "2026-12-06T20:08:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25824335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6082433500000001}]}
+{"ts": "2026-12-06T20:21:45Z", "model": "openai", "thought": "我该弄清为何修复不断推进、决策却停滞，并让每次修复沉淀成新的判断。", "material_len": 1117}
