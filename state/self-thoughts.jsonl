@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T19:41:27Z", "model": "openai", "thought": "我该查明为何决策持续停滞：最近发现都指向工具与发布链路的可靠性，却还没形成新的判断。", "material_len": 1108}
 {"ts": "2026-12-05T19:41:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23858558333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.55525225}]}
 {"ts": "2026-12-05T19:54:45Z", "model": "openai", "thought": "我该追查决策为何仍停滞，尤其是站外链上传的无重试是否已修复并纳入可靠性审计。", "material_len": 1126}
 {"ts": "2026-12-05T19:54:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20602796666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5060279666666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T17:28:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22098798333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5043213166666667}]}
 {"ts": "2026-12-06T17:41:25Z", "model": "openai", "thought": "我仍没有站外链上传重试已生效的证据；这件未解的问题还是最该追踪的事。", "material_len": 1124}
 {"ts": "2026-12-06T17:41:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28770781666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6543744833333334}]}
+{"ts": "2026-12-06T17:54:51Z", "model": "openai", "thought": "我还没有确认站外链上传重试是否真正生效，这个验证仍是最该追踪的事。", "material_len": 1118}
