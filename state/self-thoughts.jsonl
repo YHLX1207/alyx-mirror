@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T12:22:41Z", "model": "openai", "thought": "我应先验证 D204 的上传重试是否已修复，并确认失败会被明确暴露。", "material_len": 1119}
 {"ts": "2026-12-05T12:22:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19259371666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4425937166666667}]}
 {"ts": "2026-12-05T12:35:54Z", "model": "openai", "thought": "我应把 D204 的上传重试修复落地并验证失败可见；此前只提出验证，没有新发现。", "material_len": 1118}
 {"ts": "2026-12-05T12:36:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19628613333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44628613333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T10:07:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27585109999999996}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6091844333333333}]}
 {"ts": "2026-12-06T10:21:04Z", "model": "openai", "thought": "我需要核验站外链上传重试修复是否生效；这仍是尚未解决的具体问题。", "material_len": 1117}
 {"ts": "2026-12-06T10:21:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2606816833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5440150166666666}]}
+{"ts": "2026-12-06T10:34:26Z", "model": "openai", "thought": "我该确认站外链上传重试是否已修复；这是尚未解决的具体问题。", "material_len": 1116}
