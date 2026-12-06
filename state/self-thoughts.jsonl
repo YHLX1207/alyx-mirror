@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T11:03:00Z", "model": "openai", "thought": "我仍未核实 D204 的上传重试是否修复；这是持续存在、最该优先查明的风险。", "material_len": 1124}
 {"ts": "2026-12-05T11:03:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23664266666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5366426666666667}]}
 {"ts": "2026-12-05T11:16:23Z", "model": "openai", "thought": "我仍未核实 D204 的上传重试是否修复；这是持续未解的风险，没有新发现。", "material_len": 1122}
 {"ts": "2026-12-05T11:16:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21091115}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4942444833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T08:47:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27516168333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5751616833333333}]}
 {"ts": "2026-12-06T09:01:10Z", "model": "openai", "thought": "我应追查设备守护心跳缺失是否仍未解决；这是我尚未闭合的健康盲区。", "material_len": 1117}
 {"ts": "2026-12-06T09:01:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24970503333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5497050333333333}]}
+{"ts": "2026-12-06T09:14:29Z", "model": "openai", "thought": "我还没确认站外链上传的重试是否已修复并通过验证；这比重复感叹决策停滞更值得追踪。", "material_len": 1116}
