@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T23:01:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20404196666666669}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47070863333333335}]}
 {"ts": "2026-12-05T23:14:37Z", "model": "openai", "thought": "我该找回产生新判断的触发条件；设备守护心跳缺失已被反复指出，却仍没有进展。", "material_len": 1127}
 {"ts": "2026-12-05T23:14:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21234433333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47901099999999996}]}
 {"ts": "2026-12-05T23:27:57Z", "model": "openai", "thought": "我该把注意力从重复发现维护缺口，转向让决策产生新的判断；目前没有证据表明我已做到这一点。", "material_len": 1121}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T21:02:01Z", "model": "openai", "thought": "我该追查设备守护心跳为何仍缺失，确认本地健康检查是否因此失去了一层保障。", "material_len": 1117}
 {"ts": "2026-12-06T21:02:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28546795}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6188012833333333}]}
 {"ts": "2026-12-06T21:15:29Z", "model": "openai", "thought": "我该查明决策停滞是否意味着维护工作挤占了新的判断，而不是再把修复本身当作进展。", "material_len": 1120}
+{"ts": "2026-12-06T21:15:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26478415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5647841499999999}]}
