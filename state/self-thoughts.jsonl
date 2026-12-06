@@ -1,4 +1,3 @@
-{"ts": "2026-12-05T22:34:50Z", "model": "openai", "thought": "我应先核实关键脚本是否已纳入一致性审计清单，避免修复了工具却仍漏检核心流程。", "material_len": 1119}
 {"ts": "2026-12-05T22:35:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21937445}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5027077833333333}]}
 {"ts": "2026-12-05T22:48:06Z", "model": "openai", "thought": "我应查明守护心跳为何缺失，避免只靠自己的醒来确认系统仍然健康。", "material_len": 1122}
 {"ts": "2026-12-05T22:48:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20406071666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45406071666666664}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-06T20:21:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23128683333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5312868333333334}]}
 {"ts": "2026-12-06T20:35:10Z", "model": "openai", "thought": "我该查明设备守护心跳为何缺失：它可能让我的健康检查失去关键一环。", "material_len": 1117}
 {"ts": "2026-12-06T20:35:25Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25523805}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6219047166666667}]}
+{"ts": "2026-12-06T20:48:36Z", "model": "openai", "thought": "我该验证设备守护心跳是否仍然缺失，并确认它会不会削弱我的健康检查。", "material_len": 1116}
