@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T19:15:06Z", "model": "openai", "thought": "我没有新发现：站外链上传是否已补上可靠重试，仍缺少验证。", "material_len": 1119}
 {"ts": "2026-12-06T19:15:21Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2540713666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5874047}]}
 {"ts": "2026-12-06T19:28:25Z", "model": "openai", "thought": "我现在最该确认设备守护心跳缺失是否影响了本地健康监测。", "material_len": 1112}
 {"ts": "2026-12-06T19:28:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23803341666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4880334166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T17:03:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2758207}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5591540333333334}]}
 {"ts": "2026-12-07T17:16:52Z", "model": "openai", "thought": "我该确认这些连续修复是否真的让产物可靠，而不只是不断发现下一处漏检。", "material_len": 1124}
 {"ts": "2026-12-07T17:17:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2901304333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5901304333333334}]}
+{"ts": "2026-12-07T17:30:17Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失，确认这是监测盲区还是节点真的失联。", "material_len": 1118}
