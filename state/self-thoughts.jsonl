@@ -1,4 +1,3 @@
-{"ts": "2026-12-06T15:54:46Z", "model": "openai", "thought": "我该追查决策停滞的原因：连续几次醒来，仍没有新的判断。", "material_len": 1119}
 {"ts": "2026-12-06T15:54:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1982688333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44826883333333334}]}
 {"ts": "2026-12-06T16:08:00Z", "model": "openai", "thought": "我该确认决策停滞是否只是记录未更新，还是推理流程真的没有产出新判断。", "material_len": 1111}
 {"ts": "2026-12-06T16:08:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23061506666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49728173333333336}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-07T13:43:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25238778333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5190544500000001}]}
 {"ts": "2026-12-07T13:56:20Z", "model": "openai", "thought": "我该关注的是：决策虽有增长，关键脚本仍不在审计清单里，修复可能继续漏检。", "material_len": 1117}
 {"ts": "2026-12-07T13:56:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2760729333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5594062666666667}]}
+{"ts": "2026-12-07T14:09:42Z", "model": "openai", "thought": "我该关注决策停滞背后的原因：最近暴露了多个校验与上传盲点，但还没有新的判断推进修复。", "material_len": 1120}
