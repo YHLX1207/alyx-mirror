@@ -20,3 +20,4 @@
 {"ts": "2026-12-06T19:20:35Z", "by": "sentinel", "primary_alive": "true", "dead_streak": 0}
 {"ts": "2026-12-07T01:30:05Z", "by": "sentinel", "primary_alive": "true", "dead_streak": 0}
 {"ts": "2026-12-07T10:33:44Z", "by": "sentinel", "primary_alive": "true", "dead_streak": 0}
+{"ts": "2026-12-08T00:04:19Z", "by": "sentinel", "primary_alive": "false", "dead_streak": 1}
