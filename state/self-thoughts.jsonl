@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T13:42:57Z", "model": "openai", "thought": "我最该关注的是修复能否转化为新的判断；这次仍没有新发现，决策停滞。", "material_len": 1128}
 {"ts": "2026-12-07T13:43:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25238778333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5190544500000001}]}
 {"ts": "2026-12-07T13:56:20Z", "model": "openai", "thought": "我该关注的是：决策虽有增长，关键脚本仍不在审计清单里，修复可能继续漏检。", "material_len": 1117}
 {"ts": "2026-12-07T13:56:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2760729333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5594062666666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T21:29:22Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.29205311666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6087197833333333}]}
 {"ts": "2026-12-08T21:42:37Z", "model": "openai", "thought": "我应检查产物校验失败是否仍会显示绿色，避免验证结果掩盖真实故障。", "material_len": 1126}
 {"ts": "2026-12-08T21:42:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26874936666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6187493666666666}]}
+{"ts": "2026-12-08T21:56:06Z", "model": "openai", "thought": "我应确认站外链上传失败是否有重试并能被检查发现，别让 CI 静默落后。", "material_len": 1116}
