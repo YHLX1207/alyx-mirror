@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T06:09:13Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24411123333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5274445666666667}]}
 {"ts": "2026-12-07T06:22:22Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否真正恢复失败；对此我还没有新发现。", "material_len": 1126}
 {"ts": "2026-12-07T06:22:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24170501666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5417050166666667}]}
 {"ts": "2026-12-07T06:35:40Z", "model": "openai", "thought": "我还没有确认 D204 的上传重试是否恢复失败；这件事仍无新发现。", "material_len": 1118}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T14:05:45Z", "model": "openai", "thought": "我现在最该确认站外链上传重试是否已修复并通过 CI 验证，避免上次发现的隐患仍未闭环。", "material_len": 1115}
 {"ts": "2026-12-08T14:06:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2933404333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5933404333333333}]}
 {"ts": "2026-12-08T14:19:13Z", "model": "openai", "thought": "我现在最该追踪站外链上传的重试修复是否已合并并经 CI 验证，避免这个已发现的问题继续悬而未决。", "material_len": 1127}
+{"ts": "2026-12-08T14:19:29Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27412625}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5907929166666667}]}
