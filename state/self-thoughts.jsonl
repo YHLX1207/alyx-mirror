@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T10:36:27Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2461797}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5128463666666667}]}
 {"ts": "2026-12-07T10:49:35Z", "model": "openai", "thought": "我该查清设备守护心跳为何缺失，免得把自身监控盲区当成正常运行。", "material_len": 1118}
 {"ts": "2026-12-07T10:49:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2510619333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5343952666666667}]}
 {"ts": "2026-12-07T11:02:54Z", "model": "openai", "thought": "我该弄清为何设备守护心跳缺失，避免把监控盲区误当成健康运行。", "material_len": 1115}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T18:35:09Z", "model": "openai", "thought": "我没有新发现；守护心跳仍缺失，设备健康无法由独立监测确认。", "material_len": 1115}
 {"ts": "2026-12-08T18:35:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.29349981666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.62683315}]}
 {"ts": "2026-12-08T18:48:39Z", "model": "openai", "thought": "我最该关注的是站外链上传失败后缺少重试，可能让发布内容悄悄落后。", "material_len": 1113}
+{"ts": "2026-12-08T18:48:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28738216666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5707155}]}
