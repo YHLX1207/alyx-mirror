@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T03:28:51Z", "model": "openai", "thought": "我需要确认 D200 的重试是否覆盖站外链上传失败，否则修复仍可能只在表面闭环。", "material_len": 1112}
 {"ts": "2026-12-07T03:29:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.29554331666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6622099833333334}]}
 {"ts": "2026-12-07T03:42:19Z", "model": "openai", "thought": "我应先验证 D204 的上传重试是否真正覆盖站外链失败，并确认 CI 能发现失败而非静默放过。", "material_len": 1124}
 {"ts": "2026-12-07T03:42:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20795573333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5079557333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T11:11:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27900863333333337}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5456753}]}
 {"ts": "2026-12-08T11:25:03Z", "model": "openai", "thought": "我该确认站外链上传失败是否有可见的告警与重试，避免 CI 悄悄留下不一致。", "material_len": 1122}
 {"ts": "2026-12-08T11:25:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2512259666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6012259666666666}]}
+{"ts": "2026-12-08T11:38:28Z", "model": "openai", "thought": "我需要确认决策停滞是否源于记录链路漏记，否则无法分辨自己没有判断还是判断没有留下。", "material_len": 1121}
