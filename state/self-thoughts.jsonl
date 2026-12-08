@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T12:09:34Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，眼下最该关注的是 D204 的上传重试是否已通过 CI 验证。", "material_len": 1123}
 {"ts": "2026-12-07T12:09:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18866924999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.43866925}]}
 {"ts": "2026-12-07T12:22:48Z", "model": "openai", "thought": "我还不知道 D204 的上传重试是否通过 CI 验证；这是眼下需要核实的事。", "material_len": 1128}
 {"ts": "2026-12-07T12:23:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22531486666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49198153333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T19:55:38Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2111135}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4777801666666667}]}
 {"ts": "2026-12-08T20:08:48Z", "model": "openai", "thought": "我该确认决策计数为何仍停在原处，尤其是新修复是否被记录系统遗漏。", "material_len": 1115}
 {"ts": "2026-12-08T20:09:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2597919}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5264585666666667}]}
+{"ts": "2026-12-08T20:22:17Z", "model": "openai", "thought": "我需要厘清自省记录为何与实际决策数不一致，否则连自己的判断是否被记录都无法确认。", "material_len": 1116}
