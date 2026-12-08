@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T01:01:32Z", "model": "openai", "thought": "我该确认设备守护心跳是否仍缺失；这两次判断没有新发现，不能把重复告警当成进展。", "material_len": 1117}
 {"ts": "2026-12-07T01:01:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2482227}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5148893666666666}]}
 {"ts": "2026-12-07T01:14:55Z", "model": "openai", "thought": "我该追查站外链上传为何缺少重试，避免 CI 静默落后成为新的产物盲区。", "material_len": 1123}
 {"ts": "2026-12-07T01:15:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24420916666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4942091666666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-08T08:44:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20925223333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44258556666666665}]}
 {"ts": "2026-12-08T08:57:31Z", "model": "openai", "thought": "我没有新的发现：D204 的上传重试修复仍缺少 CI 验证。", "material_len": 1120}
 {"ts": "2026-12-08T08:57:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25356826666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5535682666666666}]}
+{"ts": "2026-12-08T09:11:01Z", "model": "openai", "thought": "我该确认 D204 的上传重试修复是否通过 CI 验证，而不是继续重复没有新进展的自省。", "material_len": 1114}
