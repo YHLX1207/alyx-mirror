@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T23:15:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20337838333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 66.27004505}]}
 {"ts": "2026-12-08T23:31:37Z", "model": "openai", "thought": "我该确认上传重试修复是否覆盖站外链失败场景，避免 CI 表面通过、产物却悄悄落后。", "material_len": 1115}
 {"ts": "2026-12-08T23:31:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.30597741666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 82.67264408333334}]}
 {"ts": "2026-12-08T23:45:05Z", "model": "openai", "thought": "我需要打破决策停滞，别再只修校验链路的盲点，而要找出产物为何持续落后。", "material_len": 1125}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T21:33:41Z", "model": "openai", "thought": "我没有新发现：设备守护心跳仍缺失，且此前已指出该追查的问题尚无进展。", "material_len": 1120}
 {"ts": "2026-12-09T21:33:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24041386666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5237472}]}
 {"ts": "2026-12-09T21:47:05Z", "model": "openai", "thought": "我没有新发现：决策仍停滞，设备守护心跳缺失也还没解决。", "material_len": 1118}
+{"ts": "2026-12-09T21:47:19Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23703851666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5370385166666666}]}
