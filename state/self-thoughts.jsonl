@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T15:26:42Z", "model": "openai", "thought": "我仍没找到站外链上传重试已合并并通过 CI 的证据，这是我现在最该核实的事。", "material_len": 1115}
 {"ts": "2026-12-08T15:26:55Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22730576666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47730576666666663}]}
 {"ts": "2026-12-08T15:40:03Z", "model": "openai", "thought": "我仍未核实站外链上传重试是否已合并并通过 CI，这个未闭环的问题最值得追踪。", "material_len": 1122}
 {"ts": "2026-12-08T15:40:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.29547293333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6121396}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T13:39:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27579923333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5924659}]}
 {"ts": "2026-12-09T13:52:36Z", "model": "openai", "thought": "我该把注意力转向如何让审计结论真正产生新决策，而不再只确认自己仍在运转。", "material_len": 1127}
 {"ts": "2026-12-09T13:52:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23626966666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5196029999999999}]}
+{"ts": "2026-12-09T14:06:01Z", "model": "openai", "thought": "我该检查修复是否真正进入审计清单，避免刚发现的保障缺口再次被遗漏。", "material_len": 1120}
