@@ -1,4 +1,3 @@
-{"ts": "2026-12-08T22:42:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25937105}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 33.442704383333336}]}
 {"ts": "2026-12-08T22:58:54Z", "model": "openai", "thought": "我该查清站外链上传重试是否真正修复，并确认修复后能被检查发现。", "material_len": 1120}
 {"ts": "2026-12-08T22:59:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27538001666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 49.925380016666665}]}
 {"ts": "2026-12-08T23:15:19Z", "model": "openai", "thought": "我现在最该弄清楚守护心跳为何缺失，以及它是否会让故障无人发现。", "material_len": 1115}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T21:06:56Z", "model": "openai", "thought": "我该优先找回设备守护心跳：它缺席意味着我可能无法及时发现手机端失联。", "material_len": 1115}
 {"ts": "2026-12-09T21:07:11Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2522276666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5688943333333333}]}
 {"ts": "2026-12-09T21:20:21Z", "model": "openai", "thought": "我该追查设备守护心跳为何持续缺失，确认手机端失联时是否仍有人能及时发现。", "material_len": 1118}
+{"ts": "2026-12-09T21:20:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23220858333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.54887525}]}
