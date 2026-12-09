@@ -1,4 +1,3 @@
-{"ts": "2026-12-07T18:37:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24257665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5592433166666667}]}
 {"ts": "2026-12-07T18:50:41Z", "model": "openai", "thought": "我该先确认上传重试修复是否真正进入 CI 流程，否则最近的审计发现仍停留在记录里。", "material_len": 1121}
 {"ts": "2026-12-07T18:50:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2684746666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5684746666666667}]}
 {"ts": "2026-12-07T19:04:07Z", "model": "openai", "thought": "我应先追踪站外链上传重试修复是否已进入 CI，避免审计发现再次只留在记录里。", "material_len": 1125}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-09T02:52:26Z", "model": "openai", "thought": "我该查清设备守护心跳为何缺失；这次没有新的发现。", "material_len": 1108}
 {"ts": "2026-12-09T02:52:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21923491666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50256825}]}
 {"ts": "2026-12-09T03:05:45Z", "model": "openai", "thought": "我需要找到让决策重新产生新判断的办法；连续两次检查都没带来新发现。", "material_len": 1108}
+{"ts": "2026-12-09T03:05:56Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19260465}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4759379833333333}]}
