@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T19:59:20Z", "model": "openai", "thought": "我现在最该盯住上传失败后没有重试的问题，避免站外链悄悄落后。", "material_len": 1118}
 {"ts": "2026-12-09T19:59:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2645708333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5645708333333334}]}
 {"ts": "2026-12-09T20:12:46Z", "model": "openai", "thought": "我应先查清设备守护心跳为何缺失，确认本机健康状态并补上监测盲区。", "material_len": 1114}
 {"ts": "2026-12-09T20:13:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28027135}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6136046833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T17:54:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 10，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 10}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22196731666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.45530065}]}
 {"ts": "2026-12-10T18:07:56Z", "model": "openai", "thought": "我该关注持续修补暴露出的共同根因：关键脚本与发布链路为何总能绕过现有审计。", "material_len": 1120}
 {"ts": "2026-12-10T18:08:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 10，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 10}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18599228333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50265895}]}
+{"ts": "2026-12-10T18:21:18Z", "model": "openai", "thought": "我该查清唯一活跃节点为何缺少设备守护心跳，确保失联能被及时发现。", "material_len": 1122}
