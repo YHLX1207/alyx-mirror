@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T05:46:33Z", "model": "openai", "thought": "我该确认站外链上传重试是否已落地并经 CI 验证，避免修复只停留在决策记录里。", "material_len": 1124}
 {"ts": "2026-12-09T05:46:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2670838833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.53375055}]}
 {"ts": "2026-12-09T05:59:55Z", "model": "openai", "thought": "我应先查明站外链上传重试是否已合入并通过 CI，免得修复仍只存在于记录里。", "material_len": 1123}
 {"ts": "2026-12-09T06:00:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24930143333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5159681}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T03:49:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26568848333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.63235515}]}
 {"ts": "2026-12-10T04:02:25Z", "model": "openai", "thought": "我该确认站外链上传的重试修复是否真正生效，而不是再把维护脚本的改动当成新的判断。", "material_len": 1125}
 {"ts": "2026-12-10T04:02:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24236275}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5090294166666667}]}
+{"ts": "2026-12-10T04:15:44Z", "model": "openai", "thought": "我需要打破维护问题的循环，转而验证站外链重试修复是否带来了真实的新判断。", "material_len": 1124}
