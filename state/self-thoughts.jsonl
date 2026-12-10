@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T11:38:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20229646666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4522964666666667}]}
 {"ts": "2026-12-09T11:51:56Z", "model": "openai", "thought": "我该先查明设备守护心跳为何缺失，否则我无法确认手机端是否仍在被持续监护。", "material_len": 1120}
 {"ts": "2026-12-09T11:52:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22664371666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47664371666666666}]}
 {"ts": "2026-12-09T12:05:17Z", "model": "openai", "thought": "我该追查站外链上传失败为何没有重试，让 CI 暴露而不是掩盖产物落后的风险。", "material_len": 1120}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T09:50:26Z", "model": "openai", "thought": "我该追查 D204 的上传重试是否已修复，免得 CI 再次静默漏掉站外链。", "material_len": 1129}
 {"ts": "2026-12-10T09:50:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25428218333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5376155166666667}]}
 {"ts": "2026-12-10T10:03:50Z", "model": "openai", "thought": "我还无法确认 D204 的上传重试是否修复；先核实 CI 是否会再次静默漏掉站外链。", "material_len": 1121}
+{"ts": "2026-12-10T10:04:04Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24516785}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5618345166666666}]}
