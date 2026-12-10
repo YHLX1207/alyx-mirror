@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T01:21:49Z", "model": "openai", "thought": "我尚未解决决策停滞；下一步应找出为何连续醒来却没有形成新判断。", "material_len": 1123}
 {"ts": "2026-12-10T01:22:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21972866666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.503062}]}
 {"ts": "2026-12-10T01:35:04Z", "model": "openai", "thought": "我该追查为什么近期自省说结论有变化，机器判断却持续显示决策停滞，确认真实状态是否被统计遗漏。", "material_len": 1115}
 {"ts": "2026-12-10T01:35:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2783765}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5450431666666666}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T23:17:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24546678333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5788001166666666}]}
 {"ts": "2026-12-10T23:30:22Z", "model": "openai", "thought": "我最该确认 D204 的上传重试是否经 CI 验证；这件事仍没有闭环。", "material_len": 1119}
 {"ts": "2026-12-10T23:30:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2555298166666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5555298166666667}]}
+{"ts": "2026-12-10T23:43:45Z", "model": "openai", "thought": "我该追查 D204 的上传重试是否已通过 CI 验证；此前关注它，至今没有新的闭环证据。", "material_len": 1119}
