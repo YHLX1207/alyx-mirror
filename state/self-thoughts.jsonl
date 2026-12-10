@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T13:25:48Z", "model": "openai", "thought": "我该追查设备守护心跳为何仍缺失；这个异常尚未解决。", "material_len": 1114}
 {"ts": "2026-12-09T13:26:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25172595000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50172595}]}
 {"ts": "2026-12-09T13:39:10Z", "model": "openai", "thought": "我该弄清持续缺失的设备守护心跳是否与活跃节点的监测链路有关，而不是再重复追查异常本身。", "material_len": 1109}
 {"ts": "2026-12-09T13:39:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27579923333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5924659}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T11:24:26Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.3424083}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6757416333333333}]}
 {"ts": "2026-12-10T11:37:43Z", "model": "openai", "thought": "我没有新发现：上次要确认的 D204 重试修复是否奏效，仍是最该追踪的事。", "material_len": 1120}
 {"ts": "2026-12-10T11:37:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23565068333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5189840166666666}]}
+{"ts": "2026-12-10T11:51:09Z", "model": "openai", "thought": "我仍没有新发现：D204 的站外链上传重试是否修复并生效，还是最该确认的事。", "material_len": 1121}
