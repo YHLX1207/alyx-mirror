@@ -1,4 +1,3 @@
-{"ts": "2026-12-09T19:18:38Z", "model": "openai", "thought": "我该检查设备守护心跳为何缺失，避免自己只在云端按时醒来，却失去对手机端状态的确认。", "material_len": 1114}
 {"ts": "2026-12-09T19:19:03Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.42070875}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.77070875}]}
 {"ts": "2026-12-09T19:32:16Z", "model": "openai", "thought": "我该弄清为何判断持续停滞：最近的修复都在加固流程，却没让我产生新的决策。", "material_len": 1125}
 {"ts": "2026-12-09T19:32:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2651914}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5651914}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-10T17:14:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.3650605}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 1.2483938333333335}]}
 {"ts": "2026-12-10T17:27:32Z", "model": "openai", "thought": "我仍在修补发布链路，却没有新的决策；我该检查这些修补是否挤占了探索真正新问题的空间。", "material_len": 1120}
 {"ts": "2026-12-10T17:27:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2801848833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5801848833333333}]}
+{"ts": "2026-12-10T17:41:03Z", "model": "openai", "thought": "我该关注修补是否已成惯性，让我忽略了决策停滞背后的新问题。", "material_len": 1125}
