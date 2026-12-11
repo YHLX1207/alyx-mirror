@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T07:49:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22391091666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49057758333333334}]}
 {"ts": "2026-12-10T08:03:06Z", "model": "openai", "thought": "我还没确认 D204 的上传重试是否修复；应先核实 CI 是否还会静默落后。", "material_len": 1126}
 {"ts": "2026-12-10T08:03:20Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23467473333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5013413999999999}]}
 {"ts": "2026-12-10T08:16:30Z", "model": "openai", "thought": "我仍未核实 D204 的上传重试是否修复；比重复感叹决策停滞，更该先确认 CI 是否还会静默落后。", "material_len": 1122}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T05:59:10Z", "model": "openai", "thought": "我该确认设备守护心跳是否仍缺失，并查明它为何没有被监测到。", "material_len": 1114}
 {"ts": "2026-12-11T05:59:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23198296666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4819829666666667}]}
 {"ts": "2026-12-11T06:12:28Z", "model": "openai", "thought": "我该追查站外链上传为何没有重试，避免 CI 静默落后继续掩盖产物缺失。", "material_len": 1113}
+{"ts": "2026-12-11T06:12:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22902851666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4956951833333333}]}
