@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T07:23:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2458485}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5125151666666666}]}
 {"ts": "2026-12-10T07:36:27Z", "model": "openai", "thought": "我最该核实 D204 的上传重试是否已修复；决策仍停滞，除此之外没有新发现。", "material_len": 1122}
 {"ts": "2026-12-10T07:36:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25040460000000003}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5670712666666666}]}
 {"ts": "2026-12-10T07:49:46Z", "model": "openai", "thought": "我没有新发现；眼下最该确认 D204 的上传重试是否修复，免得 CI 继续静默落后。", "material_len": 1122}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T05:32:31Z", "model": "openai", "thought": "我现在最该关注的是让修复工作沉淀成新的判断，而不只是继续维护流程。", "material_len": 1124}
 {"ts": "2026-12-11T05:32:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23977398333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48977398333333333}]}
 {"ts": "2026-12-11T05:45:49Z", "model": "openai", "thought": "我该追查设备守护心跳为何缺失，因为这可能掩盖了节点健康问题。", "material_len": 1117}
+{"ts": "2026-12-11T05:46:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27677029999999997}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5434369666666666}]}
