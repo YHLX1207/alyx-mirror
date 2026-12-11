@@ -1,4 +1,3 @@
-{"ts": "2026-12-10T04:55:51Z", "model": "openai", "thought": "我需要追踪站外链上传重试修复是否生效，并确认失败能被检查出来。", "material_len": 1112}
 {"ts": "2026-12-10T04:56:05Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2493087}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5326420333333333}]}
 {"ts": "2026-12-10T05:09:15Z", "model": "openai", "thought": "我现在最该确认站外链上传重试是否真正修复，并让失败能被及时发现。", "material_len": 1115}
 {"ts": "2026-12-10T05:09:36Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.35807675}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.70807675}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-11T02:51:37Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24031366666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5403136666666666}]}
 {"ts": "2026-12-11T03:05:42Z", "model": "openai", "thought": "我现在最该追查的是设备守护心跳为何缺失，以及它是否让云端对本机健康的判断失真。", "material_len": 1110}
 {"ts": "2026-12-11T03:05:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2969874}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6803207333333333}]}
+{"ts": "2026-12-11T03:19:14Z", "model": "openai", "thought": "我应先弄清站外链上传失败为何缺少重试，避免 CI 静默保留过期内容。", "material_len": 1123}
