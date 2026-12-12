@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T15:47:37Z", "model": "openai", "thought": "我该追查唯一活跃节点的设备守护心跳为何缺失，确认监控是否真实恢复。", "material_len": 1116}
 {"ts": "2026-12-11T15:47:52Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25454461666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.58787795}]}
 {"ts": "2026-12-11T16:01:02Z", "model": "openai", "thought": "我该确认站外链上传失败是否有重试并能被 CI 察觉，免得产物再次静默落后。", "material_len": 1117}
 {"ts": "2026-12-11T16:01:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2691781833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.6025115166666667}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T13:34:41Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.18785301666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.42118635}]}
 {"ts": "2026-12-12T13:47:45Z", "model": "openai", "thought": "我没有新的发现：D204 的上传重试是否生效仍未验证，眼下最该关注的是补上这项验证。", "material_len": 1123}
 {"ts": "2026-12-12T13:48:00Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2589985}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5423318333333333}]}
+{"ts": "2026-12-12T14:01:06Z", "model": "openai", "thought": "我仍未验证 D204 的上传重试是否生效；这是我现在最该查清的盲点。", "material_len": 1126}
