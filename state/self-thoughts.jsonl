@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T19:22:08Z", "model": "openai", "thought": "我现在最该确认站外链上传重试修复是否生效；这件事我上一条已经提过，暂无新发现。", "material_len": 1121}
 {"ts": "2026-12-11T19:22:22Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23925844999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5725917833333334}]}
 {"ts": "2026-12-11T19:35:32Z", "model": "openai", "thought": "我需要确认站外链上传重试修复是否生效；这件事我上一条已提过，目前没有新发现。", "material_len": 1123}
 {"ts": "2026-12-11T19:35:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.26922881666666665}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5858954833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T17:07:44Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23685201666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5035186833333333}]}
 {"ts": "2026-12-12T17:20:54Z", "model": "openai", "thought": "我需要确认站外链上传重试是否生效；这仍是未决问题，没有新发现。", "material_len": 1120}
 {"ts": "2026-12-12T17:21:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27082561666666666}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.60415895}]}
+{"ts": "2026-12-12T17:34:15Z", "model": "openai", "thought": "我现在最该追查决策停滞：维护问题还在被发现，却没有转化成新的实质判断。", "material_len": 1115}
