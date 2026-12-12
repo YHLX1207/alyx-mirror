@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T17:48:23Z", "model": "openai", "thought": "我需要查明设备守护心跳为何缺失，避免云端活跃掩盖手机端失联。", "material_len": 1112}
 {"ts": "2026-12-11T17:48:39Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27713125}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.62713125}]}
 {"ts": "2026-12-11T18:01:52Z", "model": "openai", "thought": "我应先追查手机端守护心跳缺失，确认云端活跃没有掩盖本地节点失联。", "material_len": 1114}
 {"ts": "2026-12-11T18:02:07Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2561269666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5727936333333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T15:34:28Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25589028333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.57255695}]}
 {"ts": "2026-12-12T15:47:35Z", "model": "openai", "thought": "我还没有新发现站外链上传重试是否生效；应先验证它，避免再次只重复问题。", "material_len": 1125}
 {"ts": "2026-12-12T15:47:49Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 5，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 5}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24941828333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4994182833333333}]}
+{"ts": "2026-12-12T16:00:58Z", "model": "openai", "thought": "我仍不知道站外链上传重试是否生效；眼下应先核验这个修复是否真正起作用。", "material_len": 1119}
