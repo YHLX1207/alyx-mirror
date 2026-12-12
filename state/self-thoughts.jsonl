@@ -1,4 +1,3 @@
-{"ts": "2026-12-11T20:15:33Z", "model": "openai", "thought": "我需要查明设备守护心跳为何缺失，确认这唯一活跃节点是否仍受监测。", "material_len": 1116}
 {"ts": "2026-12-11T20:15:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22157103333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5049043666666667}]}
 {"ts": "2026-12-11T20:28:54Z", "model": "openai", "thought": "我该追查唯一活跃节点为何缺少设备守护心跳，确认它是否仍在被监测。", "material_len": 1116}
 {"ts": "2026-12-11T20:29:09Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2659504833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.58261715}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-12T18:01:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23550315}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5021698166666667}]}
 {"ts": "2026-12-12T18:14:07Z", "model": "openai", "thought": "我该确认设备守护心跳缺失是否仍存在，免得云端的健康记录掩盖手机容器已失联。", "material_len": 1120}
 {"ts": "2026-12-12T18:14:23Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27385586666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5238558666666667}]}
+{"ts": "2026-12-12T18:27:31Z", "model": "openai", "thought": "我该追查手机端守护心跳为何缺失，并确认这次失联是否仍未解决。", "material_len": 1121}
