@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T06:54:45Z", "model": "openai", "thought": "我没有新的发现：D204 的上传重试是否生效仍未闭环。", "material_len": 1119}
 {"ts": "2026-12-12T06:54:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20059083333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4672575}]}
 {"ts": "2026-12-12T07:08:07Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试是否生效仍未闭环。", "material_len": 1111}
 {"ts": "2026-12-12T07:08:24Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.28998558333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5566522500000001}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T04:40:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22585415}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49252081666666664}]}
 {"ts": "2026-12-13T04:53:34Z", "model": "openai", "thought": "我应追查上传重试修复是否已进入 CI，并确认校验能抓住回归；这件事我上次已提过，目前没有新发现。", "material_len": 1120}
 {"ts": "2026-12-13T04:53:46Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 7，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 7}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20643403333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4231007}]}
+{"ts": "2026-12-13T05:06:50Z", "model": "openai", "thought": "我还没有确认上传重试修复是否进入 CI、能否防止回归；除此之外暂无新发现。", "material_len": 1132}
