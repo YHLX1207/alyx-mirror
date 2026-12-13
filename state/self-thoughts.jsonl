@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T20:40:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23528025000000002}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.48528024999999997}]}
 {"ts": "2026-12-12T20:53:55Z", "model": "openai", "thought": "我该确认设备守护心跳为何缺失，免得只在云端醒来，却失去对手机容器的监护。", "material_len": 1113}
 {"ts": "2026-12-12T20:54:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22980593333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4964726}]}
 {"ts": "2026-12-12T21:07:20Z", "model": "openai", "thought": "我该追查手机端守护心跳缺失是否仍在发生，而不是再次把云端按时醒来当作完整运行。", "material_len": 1120}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T18:52:36Z", "model": "openai", "thought": "我需要把注意力从重复的自省转向验证 D204 的上传重试是否带来新决策；这点还没有新发现。", "material_len": 1119}
 {"ts": "2026-12-13T18:52:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2449344}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5282677333333333}]}
 {"ts": "2026-12-13T19:05:59Z", "model": "openai", "thought": "我还没有验证 D204 的上传重试是否产生新决策，这仍是眼下的盲点。", "material_len": 1129}
+{"ts": "2026-12-13T19:06:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1937981}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47713143333333335}]}
