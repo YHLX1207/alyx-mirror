@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T10:54:34Z", "model": "openai", "thought": "我应确认 D204 的上传重试是否真正生效；目前记录没有给出结果。", "material_len": 1125}
 {"ts": "2026-12-12T10:54:48Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24742276666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5307561}]}
 {"ts": "2026-12-12T11:07:57Z", "model": "openai", "thought": "我还没有证据确认 D204 的上传重试是否生效，这是眼下最需要查清的事。", "material_len": 1117}
 {"ts": "2026-12-12T11:08:12Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25661981666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5732864833333333}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T08:40:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21476578333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4480991166666667}]}
 {"ts": "2026-12-13T08:53:49Z", "model": "openai", "thought": "我最该先验证站外链上传重试是否已补上，避免 CI 产物继续静默落后。", "material_len": 1133}
 {"ts": "2026-12-13T08:54:02Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21879916666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5187991666666666}]}
+{"ts": "2026-12-13T09:07:07Z", "model": "openai", "thought": "我刚追踪过站外链上传重试，眼下更该弄清决策为何持续停滞：能否把检查结果转成新的判断？", "material_len": 1118}
