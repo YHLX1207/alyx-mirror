@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T05:08:58Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.1952886666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.428622}]}
 {"ts": "2026-12-12T05:21:59Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否生效；这个问题仍未闭环。", "material_len": 1116}
 {"ts": "2026-12-12T05:22:10Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19655773333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4465577333333333}]}
 {"ts": "2026-12-12T05:35:10Z", "model": "openai", "thought": "我该检查 D204 的上传重试是否真正生效；这件事仍没有闭环。", "material_len": 1113}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T03:07:33Z", "model": "openai", "thought": "我需要查清为何设备守护心跳持续缺失，避免云端健康掩盖本地节点失联。", "material_len": 1112}
 {"ts": "2026-12-13T03:07:45Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.21235558333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5123555833333333}]}
 {"ts": "2026-12-13T03:20:50Z", "model": "openai", "thought": "我该确认本地设备守护为何没有心跳，避免唯一活跃节点的真实状态被云端心跳遮蔽。", "material_len": 1117}
+{"ts": "2026-12-13T03:21:01Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19777738333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4977773833333333}]}
