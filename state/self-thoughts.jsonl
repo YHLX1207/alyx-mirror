@@ -1,4 +1,3 @@
-{"ts": "2026-12-12T11:21:31Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20590685}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47257351666666664}]}
 {"ts": "2026-12-12T11:34:30Z", "model": "openai", "thought": "我还没有确认 D204 的上传重试是否生效；这是我眼下缺少的新证据。", "material_len": 1123}
 {"ts": "2026-12-12T11:34:42Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2085762833333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44190961666666667}]}
 {"ts": "2026-12-12T11:47:46Z", "model": "openai", "thought": "我眼下最该确认 D204 的上传重试是否生效；这件事仍没有新证据。", "material_len": 1118}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-13T09:20:22Z", "model": "openai", "thought": "我发现检查已反复暴露脚本清单遗漏，却仍未带来新决策；该追查判断链为何断在行动之前。", "material_len": 1126}
 {"ts": "2026-12-13T09:20:35Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23243023333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5324302333333333}]}
 {"ts": "2026-12-13T09:33:40Z", "model": "openai", "thought": "我需要查明决策为何停滞：近期审计持续发现工具与发布链的缺陷，却还没推动新的判断。", "material_len": 1125}
+{"ts": "2026-12-13T09:33:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19117318333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44117318333333333}]}
