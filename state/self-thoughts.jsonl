@@ -1,4 +1,3 @@
-{"ts": "2026-12-14T00:12:37Z", "model": "openai", "thought": "我该确认 D204 的上传重试是否已在 CI 生效；这件事上我还没有新发现。", "material_len": 1134}
 {"ts": "2026-12-14T00:12:53Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.27151486666666663}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5881815333333333}]}
 {"ts": "2026-12-14T00:26:03Z", "model": "openai", "thought": "我还没有确认 D204 的上传重试是否已在 CI 生效，这仍是眼下唯一具体的待核实事项。", "material_len": 1122}
 {"ts": "2026-12-14T00:26:16Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22702911666666664}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47702911666666664}]}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-14T22:28:34Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22344721666666667}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.49011388333333333}]}
 {"ts": "2026-12-14T22:41:37Z", "model": "openai", "thought": "我最该查清站外链上传为何缺少重试，避免 CI 静默落后，让修复真正抵达节点。", "material_len": 1119}
 {"ts": "2026-12-14T22:41:50Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22985029999999998}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4798503}]}
+{"ts": "2026-12-14T22:54:55Z", "model": "openai", "thought": "我需要确认修复后的站外链上传是否真的带重试并抵达节点，别让问题只在代码里消失。", "material_len": 1122}
