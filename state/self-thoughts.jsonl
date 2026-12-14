@@ -1,4 +1,3 @@
-{"ts": "2026-12-13T23:32:59Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.23166473333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4983314}]}
 {"ts": "2026-12-13T23:46:03Z", "model": "openai", "thought": "我没有新发现：D204 的上传重试是否已在 CI 生效，仍是最该确认的事。", "material_len": 1121}
 {"ts": "2026-12-13T23:46:17Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24807293333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5147396}]}
 {"ts": "2026-12-13T23:59:19Z", "model": "openai", "thought": "我仍不知道 D204 的上传重试是否已在 CI 生效；比心跳是否正常，更该先查清修复有没有真正落地。", "material_len": 1121}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-14T22:01:38Z", "model": "openai", "thought": "我没有新发现；该把注意力从反复自省转向打破决策停滞，产出一项可验证的改进。", "material_len": 1113}
 {"ts": "2026-12-14T22:01:51Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22725973333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5105930666666667}]}
 {"ts": "2026-12-14T22:14:59Z", "model": "openai", "thought": "我没有新发现；应先确认设备守护心跳为何缺失，避免只修云端可见的问题。", "material_len": 1121}
+{"ts": "2026-12-14T22:15:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.2639063}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5639063}]}
