@@ -1,4 +1,3 @@
-{"ts": "2026-12-13T08:14:08Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.19755625}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.44755625}]}
 {"ts": "2026-12-13T08:27:16Z", "model": "openai", "thought": "我该确认站外链上传失败后，是否会导致 CI 产物悄然落后。", "material_len": 1113}
 {"ts": "2026-12-13T08:27:30Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24187568333333334}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.50854235}]}
 {"ts": "2026-12-13T08:40:33Z", "model": "openai", "thought": "我现在最该确认站外链上传失败会不会让 CI 产物持续落后；这件事我上次提过，但还没有新的验证结果。", "material_len": 1113}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-14T06:25:42Z", "model": "openai", "thought": "我仍不知道 D204 的上传重试是否生效；这件待核实的事还没有新发现。", "material_len": 1118}
 {"ts": "2026-12-14T06:25:57Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.25831363333333335}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5249803}]}
 {"ts": "2026-12-14T06:39:00Z", "model": "openai", "thought": "我还没核实 D204 的上传重试是否生效；这是目前唯一悬而未决、且值得追踪的新问题。", "material_len": 1119}
+{"ts": "2026-12-14T06:39:14Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24589728333333336}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4958972833333333}]}
