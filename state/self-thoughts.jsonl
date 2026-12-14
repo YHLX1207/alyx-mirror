@@ -1,4 +1,3 @@
-{"ts": "2026-12-13T03:34:15Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.20387333333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.47053999999999996}]}
 {"ts": "2026-12-13T03:47:19Z", "model": "openai", "thought": "我应核实最近修复是否已进入决策流程，而不只是持续补工具链的缺口。", "material_len": 1115}
 {"ts": "2026-12-13T03:47:32Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.22157523333333332}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.4882419}]}
 {"ts": "2026-12-13T04:00:36Z", "model": "openai", "thought": "我该确认站外链上传失败是否能被检测并重试，免得修复再次只停留在工具层。", "material_len": 1116}
@@ -198,3 +197,4 @@
 {"ts": "2026-12-14T01:46:04Z", "model": "openai", "thought": "我仍没有证据确认 D204 的上传重试已在 CI 生效；这件事还卡在核实上。", "material_len": 1122}
 {"ts": "2026-12-14T01:46:18Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24835183333333333}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5150184999999999}]}
 {"ts": "2026-12-14T01:59:29Z", "model": "openai", "thought": "我现在最该确认 D204 的上传重试是否已在 CI 生效；这仍是我尚未核实的唯一进展。", "material_len": 1122}
+{"ts": "2026-12-14T01:59:43Z", "model": "(rule-based)", "degraded": true, "severity": "warn", "thought": "心跳涨了 6，决策没动。我在按时醒来，但没有产生实质判断——这种活着是空的。", "facts": [{"k": "heartbeat_delta", "v": 6}, {"k": "decision_delta", "v": 0}, {"k": "thought_age", "v": 0.24804906666666668}, {"k": "active_nodes", "v": 1}, {"k": "offsite_age", "v": 0.5147157333333333}]}
